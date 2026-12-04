@@ -161,7 +161,16 @@ function setLanguage(lang){
 }
   document.getElementById('languageSelect').value='zh-Hans';
 setLanguage('zh-Hans');
-document.getElementById('languageSelect').addEventListener('change',e=>{setLanguage(e.target.value);if(typeof groups!=='undefined'){document.querySelectorAll('.choices').forEach(group=>{const active=group.querySelector('.choice.active');if(active)groups[group.dataset.group]=active.textContent.trim();});updateSummary();}});
+document.getElementById('languageSelect').addEventListener('change',e=>{
+ const lang=e.target.value;
+ const paths={
+   'zh-Hant':'/',
+   'zh-Hans':'/zh-hans/',
+   'en':'/en/'
+ };
+ const target=paths[lang]||'/';
+ window.location.href=target;
+});,e=>{setLanguage(e.target.value);if(typeof groups!=='undefined'){document.querySelectorAll('.choices').forEach(group=>{const active=group.querySelector('.choice.active');if(active)groups[group.dataset.group]=active.textContent.trim();});updateSummary();}});
 </script>
 
 <script>
