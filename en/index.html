@@ -167,16 +167,35 @@ function setLanguage(lang){
 }
   document.getElementById('languageSelect').value='en';
 setLanguage('en')
-document.getElementById('languageSelect').addEventListener('change',e=>{
- const lang=e.target.value;
+
+const languageSelect=document.getElementById('languageSelect');
+
+const currentPath=window.location.pathname.replace(/\/+$/,'')||'/';
+
+let currentLang='zh-Hant';
+
+if(currentPath==='/zh-hans'){
+ currentLang='zh-Hans';
+}else if(currentPath==='/en'){
+ currentLang='en';
+}
+
+// 根据当前网址设置语言选择器
+languageSelect.value=currentLang;
+
+// 根据当前网址执行对应语言翻译
+setLanguage(currentLang);
+
+// 切换语言时跳转到对应网址
+languageSelect.addEventListener('change',e=>{
  const paths={
-   'zh-Hant':'/',
-   'zh-Hans':'/zh-hans/',
-   'en':'/en/'
+  'zh-Hant':'/',
+  'zh-Hans':'/zh-hans/',
+  'en':'/en/'
  };
- const target=paths[lang]||'/';
- window.location.href=target;
-});,e=>{setLanguage(e.target.value);if(typeof groups!=='undefined'){document.querySelectorAll('.choices').forEach(group=>{const active=group.querySelector('.choice.active');if(active)groups[group.dataset.group]=active.textContent.trim();});updateSummary();}});
+ window.location.href=paths[e.target.value]||'/';
+});
+
 </script>
 
 <script>
