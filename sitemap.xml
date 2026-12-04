@@ -1,10 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Traditional Chinese Homepage -->
   <url>
     <loc>https://feiyuanads.com/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://feiyuanads.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://feiyuanads.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://feiyuanads.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://feiyuanads.com/" />
   </url>
 
+  <!-- Simplified Chinese Homepage -->
+  <url>
+    <loc>https://feiyuanads.com/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://feiyuanads.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://feiyuanads.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://feiyuanads.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://feiyuanads.com/" />
+  </url>
+
+  <!-- English Homepage -->
+  <url>
+    <loc>https://feiyuanads.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://feiyuanads.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://feiyuanads.com/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://feiyuanads.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://feiyuanads.com/" />
+  </url>
+
+  <!-- Advertising Service Pages -->
   <url>
     <loc>https://feiyuanads.com/tiktok-ads/</loc>
   </url>
@@ -22,4 +49,3 @@
   </url>
 
 </urlset>
-
