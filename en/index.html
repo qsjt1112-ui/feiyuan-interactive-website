@@ -132,6 +132,8 @@ const languagePack = {
 "品牌背景 & company information": "Brand Background & Company Information"
 }}
 };
+
+ };
 const originalTextNodes = [];
 const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){const node=walker.currentNode;if(node.nodeValue.trim()) originalTextNodes.push({node,original:node.nodeValue});}
