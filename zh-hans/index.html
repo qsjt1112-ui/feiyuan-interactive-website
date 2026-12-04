@@ -159,6 +159,8 @@ function setLanguage(lang){
  const contactTitle=document.querySelector('[data-i18n-contact-title]');
  if(contactTitle) contactTitle.textContent=lang==='en'?'Start a conversation':(lang==='zh-Hans'?'开始你的合作咨询':'開始你的合作諮詢');
 }
+  document.getElementById('languageSelect').value='zh-Hans';
+setLanguage('zh-Hans');
 document.getElementById('languageSelect').addEventListener('change',e=>{setLanguage(e.target.value);if(typeof groups!=='undefined'){document.querySelectorAll('.choices').forEach(group=>{const active=group.querySelector('.choice.active');if(active)groups[group.dataset.group]=active.textContent.trim();});updateSummary();}});
 </script>
 
